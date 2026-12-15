@@ -1,0 +1,18 @@
+# Mixed sample troubleshooting inputs across kubectl, helm, and Azure CLI (az aks)
+# Run with: ./k8s-debug.sh --file samples/sample_inputs.txt
+
+Warning BackOff: Back-off 5m0s restarting failed container orders-api in pod orders-api-6d9f7b8c-x2k9m
+Last State: Terminated, Reason: OOMKilled, Exit Code: 137 - java container exceeded 2Gi memory limit
+Warning FailedScheduling: 0/6 nodes are available: 6 Insufficient cpu
+State: Waiting, Reason: CreateContainerConfigError - secret "stripe-webhook-secret" not found
+Error from server (Forbidden): secrets is forbidden: User "system:serviceaccount:prod:checkout-sa" cannot get resource "secrets"
+Error: UPGRADE FAILED: another operation (install/upgrade/rollback) is in progress
+Error: INSTALLATION FAILED: rendered manifests contain a resource that already exists. invalid ownership metadata; missing key "app.kubernetes.io/managed-by": must be set to "Helm"
+Error: template: payments/templates/deployment.yaml:38:24: executing "payments/templates/deployment.yaml" at <.Values.ingress.host>: nil pointer evaluating interface {}.host
+Error: UPGRADE FAILED: pre-upgrade hooks failed: job db-schema-migrate failed: BackoffLimitExceeded
+Failed to pull image "acmeprod.azurecr.io/catalog/service:v2.3.1": rpc error: code = Unknown desc = failed to authorize: 401 Unauthorized
+kubelogin failed to refresh token: AADSTS700082 refresh token has expired; Unable to connect to AKS API server
+Code: QuotaExceeded - Operation could not be completed as it results in exceeding approved standardDSv3Family Cores quota during AKS nodepool scale
+Warning FailedCreatePodSandBox: plugin type="azure-vnet" failed (add): Failed to allocate address: No available addresses (SubnetIsFull)
+AADSTS70021: No matching federated identity record found for presented assertion subject system:serviceaccount:prod:payments-sa on AKS Key Vault CSI mount
+az aks upgrade failed with Code: PodDrainFailure - Cannot evict pod as it would violate the pod's disruption budget

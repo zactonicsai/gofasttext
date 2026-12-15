@@ -1,0 +1,27 @@
+# expected_label	expected_tool	unseen_query
+__label__k8s_crashloop_backoff	kubectl	pod notification-api-6b7c8d-q2w3 status CrashLoopBackOff container exited code 1 right after boot
+__label__k8s_oom_killed	kubectl	container etl-parser terminated with Reason OOMKilled Exit Code 137 exceeded 1Gi memory limit
+__label__k8s_image_pull_error	kubectl	Warning Failed ErrImagePull failed to pull image docker.io/acme/worker:v4.9.9 manifest unknown
+__label__k8s_pending_scheduling	kubectl	Warning FailedScheduling 0/5 nodes are available 5 Insufficient memory pod stuck in Pending
+__label__k8s_config_secret_missing	kubectl	pod stuck in CreateContainerConfigError Error couldn't find key DB_PASS in Secret prod/db-auth
+__label__k8s_probe_failed	kubectl	Warning Unhealthy Readiness probe failed Get http://10.244.1.19:8080/readyz HTTP statuscode 503
+__label__k8s_pvc_volume_mount	kubectl	pod postgres-0 stuck ContainerCreating Warning FailedMount Unable to attach or mount volumes timed out
+__label__k8s_dns_service_network	kubectl	dial tcp lookup shipping-api.prod.svc.cluster.local on 10.96.0.10:53 no such host CoreDNS
+__label__k8s_rbac_forbidden	kubectl	Error from server (Forbidden) configmaps is forbidden User system:serviceaccount:prod:runner cannot list resource
+__label__helm_operation_in_progress	helm	Error UPGRADE FAILED another operation install upgrade rollback is in progress release stuck pending-upgrade
+__label__helm_resource_already_exists	helm	INSTALLATION FAILED rendered manifests contain a resource that already exists invalid ownership metadata missing managed-by Helm
+__label__helm_template_values_error	helm	helm template error nil pointer evaluating interface {}.tag and error converting YAML to JSON
+__label__helm_repo_chart_not_found	helm	Error failed to download chart version not found in repository run helm repo update
+__label__helm_hook_atomic_timeout	helm	Error UPGRADE FAILED pre-upgrade hooks failed job db-migrate BackoffLimitExceeded and atomic rollback timed out
+__label__helm_webhook_api_deprecated	helm	Internal error occurred failed calling webhook webhook.cert-manager.io no endpoints available for service
+__label__aks_acr_pull_unauthorized	az-aks	Failed to pull image globalprod.azurecr.io/api/gateway:v1.2 401 Unauthorized AKS kubelet missing AcrPull
+__label__aks_auth_kubelogin_kubeconfig	az-aks	kubelogin token expired AADSTS700082 and kubectl dial tcp :443 i/o timeout against private AKS cluster
+__label__aks_nodepool_scale_quota	az-aks	az aks nodepool scale failed QuotaExceeded exceeding approved standardDSv3Family Cores quota in eastus
+__label__aks_cni_subnet_ip_exhaustion	az-aks	FailedCreatePodSandBox azure-vnet Failed to allocate address No available addresses Code SubnetIsFull on AKS
+__label__aks_node_notready_pleg	az-aks	AKS worker node aks-nodepool1-vmss000004 went NodeNotReady PLEG is not healthy Kubelet stopped posting node status
+__label__aks_csi_disk_file_storage	az-aks	csi.azuredisk.storage.azure.com AttachVolume.Attach failed disk and node are in different availability zones on AKS
+__label__aks_workload_identity_keyvault	az-aks	AADSTS70021 No matching federated identity record found mounting Key Vault secrets-store.csi.k8s.io on AKS pod
+__label__aks_lb_ingress_snat_network	az-aks	AKS LoadBalancer service EXTERNAL-IP stuck pending Warning EnsuringLoadBalancerFailed and outbound SNAT exhaustion
+__label__aks_upgrade_pdb_drain_failed	az-aks	az aks upgrade failed Code PodDrainFailure Cannot evict pod as it would violate the pod disruption budget
+__label__k8s_crashloop_backoff	kubectl	my k8s pod keeps crshing on startup in crashloopbackof with exit code 1
+__label__helm_operation_in_progress	helm	helm upgarde stuck says anothr operation install upgrade rollback is in progres

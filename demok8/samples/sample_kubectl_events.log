@@ -1,0 +1,9 @@
+# Sample Kubernetes (kubectl) error events & container log lines
+# Run with: ./k8s-debug.sh --file samples/sample_kubectl_events.log
+
+Back-off restarting failed container billing-worker in pod billing-worker-78c9d-k4p2 exit code 1
+Memory cgroup out of memory: Killed process 41 (python3) container terminated Reason OOMKilled exit code 137
+Warning Failed: ErrImagePull rpc error desc manifest for ghcr.io/org/webapp:v9.8.7 not found
+Warning Unhealthy: Readiness probe failed: HTTP probe failed with statuscode: 503
+Warning FailedMount: Unable to attach or mount volumes: unmounted volumes=[pgdata]: timed out waiting for the condition
+dial tcp: lookup inventory-svc.prod.svc.cluster.local on 10.96.0.10:53: no such host

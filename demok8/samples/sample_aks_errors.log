@@ -1,0 +1,12 @@
+# Sample Azure CLI & AKS (az aks) operational failures
+# Run with: ./k8s-debug.sh --file samples/sample_aks_errors.log
+
+ErrImagePull: contosoprod.azurecr.io/payments/gateway:v4.1.0 unauthorized: authentication required visit aka.ms/acr/authorization
+Unable to connect to the server: dial tcp 20.85.10.99:443: i/o timeout client IP not in AKS api-server-authorized-ip-ranges
+az aks nodepool scale failed: SkuNotAvailable requested VM size Standard_D8s_v5 not available in eastus zone 2
+Code: SubnetIsFull - Subnet aks-prod-snet /24 does not have enough capacity for 31 IP addresses on Azure CNI
+Node aks-userpool1-19283746-vmss000003 status is now: NodeNotReady (PLEG is not healthy: pleg was last seen active 4m35s ago)
+AttachVolume.Attach failed for volume pvc-disk01: csi.azuredisk.storage.azure.com disk and node are in different availability zones
+AADSTS70021: No matching federated identity record found for presented assertion on AKS Workload Identity pod
+Service ingress-public EXTERNAL-IP stuck on <pending>: Warning EnsuringLoadBalancerFailed authorization failed on custom VNet subnet
+az aks nodepool upgrade failed: PodDrainFailure Cannot evict pod as it would violate the pod's disruption budget

@@ -1,0 +1,720 @@
+__label__k8s_config_secret_missing Error couldn't find key LICENSE_KEY in Secret enterprise/license CreateContainerConfigError
+__label__helm_operation_in_progress pipeline retry failed with UPGRADE FAILED another operation (install/upgrade/rollback) is in progress
+__label__helm_resource_already_exists orphaned ClusterRoleBinding left in cluster causes helm install resource already exists error
+__label__aks_cni_subnet_ip_exhaustion verify subnet prefix and allocated ipConfigurations for AKS Azure CNI
+__label__helm_resource_already_exists Unable to continue with install CustomResourceDefinition certificates.cert-manager.io in namespace exists and cannot be imported
+__label__aks_auth_kubelogin_kubeconfig error loading kubeconfig after AKS AAD migration need kubelogin convert-kubeconfig -l azurecli
+__label__k8s_pvc_volume_mount Warning FailedAttachVolume Multi-Attach error for volume pvc-8f9e7d6c Volume is already exclusively attached to one node
+__label__aks_nodepool_scale_quota verify Azure vCPU quota with az vm list-usage when AKS nodepool fails to scale
+__label__helm_template_values_error template rendering failed range can't iterate over nil or scalar value in values.yaml
+__label__aks_workload_identity_keyvault AADSTS700213: No matching federated identity record found for presented assertion issuer OIDC trailing slash mismatch on AKS
+__label__aks_nodepool_scale_quota az aks nodepool scale failed SkuNotAvailable The requested VM size Standard_D8s_v5 is not available in location eastus zone 2
+__label__aks_cni_subnet_ip_exhaustion Azure CNI IP exhaustion blocking both new pods and autoscaler nodes SubnetIsFull
+__label__helm_operation_in_progress how to unlock a stuck helm release in pending-upgrade or pending-install
+__label__aks_acr_pull_unauthorized ImagePullBackOff on AKS for devopsacr.azurecr.io/service:latest visit aka.ms/acr/authorization
+__label__aks_upgrade_pdb_drain_failed verify PDB ALLOWED DISRUPTIONS before and after failed az aks upgrade
+__label__helm_template_values_error at <.Values.ingress.tls.secretName> nil pointer evaluating interface {}.secretName
+__label__aks_auth_kubelogin_kubeconfig error exec plugin invalid apiVersion client.authentication.k8s.io/v1alpha1 kubelogin AAD AKS kubeconfig
+__label__helm_repo_chart_not_found Error no chart name found in index.yaml for requested version
+__label__aks_cni_subnet_ip_exhaustion pods stuck in ContainerCreating FailedCreatePodSandBox azure-vnet failed to allocate IP
+__label__helm_template_values_error yaml unmarshal error cannot unmarshal !!str into Go struct field Container.ports of type []v1.ContainerPort
+__label__k8s_rbac_forbidden leases.coordination.k8s.io is forbidden User system:serviceaccount:app:worker cannot create resource leases leader election failed
+__label__aks_csi_disk_file_storage AttachVolume.Attach failed MaxDataDiskCountExceeded maximum number of data disks allowed on Standard_B2s VM is 4
+__label__k8s_dns_service_network urllib3 NameResolutionError Failed to resolve 'inventory-svc.shop.svc.cluster.local'
+__label__aks_workload_identity_keyvault Key Vault CSI provider error 403 ForbiddenByRbac caller managed identity lacks Key Vault Secrets User role
+__label__aks_nodepool_scale_quota az aks nodepool add --enable-cluster-autoscaler failed with Code PropertyChangeNotAllowed or SkuNotAvailable
+__label__aks_nodepool_scale_quota LowPriorityCores quota exceeded when scaling AKS Spot node pool in westus2
+__label__helm_webhook_api_deprecated admission webhook timeout blocking all helm deployments in cluster
+__label__aks_upgrade_pdb_drain_failed AKS upgrade failed waiting for node aks-nodepool1-vmss000003 to drain single-replica pod with minAvailable: 1 PDB
+__label__aks_upgrade_pdb_drain_failed az monitor activity-log shows Upgrade ManagedCluster Failed PodDrainFailure on AKS
+__label__aks_cni_subnet_ip_exhaustion Code SubnetIsFull during az aks nodepool add in custom VNet subnet
+__label__helm_repo_chart_not_found helm dependency update failed can't get a valid version for repositories subchart not found
+__label__aks_node_notready_pleg kubelet systemd service crashed or hung on AKS node inspect with kubectl debug node
+__label__k8s_image_pull_error Warning Failed Error InvalidImageName Failed to apply default image tag invalid reference format
+__label__aks_upgrade_pdb_drain_failed Cannot evict pod during AKS VMSS surge upgrade PodDisruptionBudget minAvailable equals current ready replicas
+__label__k8s_pending_scheduling FailedScheduling preemption not helpful 0/6 nodes are available for pod high-mem-job
+__label__k8s_dns_service_network kube-dns service 10.96.0.10 has 0 endpoints CoreDNS pods not ready in kube-system
+__label__helm_repo_chart_not_found helm install error repo acme-charts not configured on CI runner
+__label__helm_resource_already_exists label validation error key app.kubernetes.io/managed-by must equal Helm current value is kustomize
+__label__aks_cni_subnet_ip_exhaustion AKS upgrade surge node failed to provision with Code SubnetIsFull in VNet subnet
+__label__k8s_pending_scheduling 0/9 nodes are available 9 node(s) didn't match pod anti-affinity rules FailedScheduling
+__label__aks_csi_disk_file_storage csi.azuredisk.storage.azure.com DetachDisk timed out blocking StatefulSet pod reschedule on AKS
+__label__k8s_oom_killed pod report-generator-5c6d7e-j9k1 died with exit code 137 out of memory
+__label__k8s_pending_scheduling 0/7 nodes are available 2 Insufficient memory 5 node(s) didn't satisfy existing pods anti-affinity
+__label__k8s_rbac_forbidden ingressroutes.traefik.io is forbidden User system:serviceaccount:ingress:traefik cannot watch resource
+__label__helm_hook_atomic_timeout why did my helm upgrade --atomic fail and roll back with timed out waiting for the condition
+__label__k8s_pvc_volume_mount kubectl get pvc shows STATUS Pending StorageClass standard-rwo provisioner timeout
+__label__k8s_rbac_forbidden deployments.apps is forbidden User system:serviceaccount:ci:deployer cannot patch resource deployments in namespace staging
+__label__k8s_pvc_volume_mount FailedMount error mounting volume read-only filesystem on block device /dev/sdb
+__label__aks_node_notready_pleg Warning SystemOOM / KernelHungTask on AKS VMSS instance causing node to flip to NotReady
+__label__aks_csi_disk_file_storage file.csi.azure.com failed to create file share storage account quota or private endpoint DNS privatelink.file.core.windows.net missing
+__label__helm_operation_in_progress helm list -a shows STATUS pending-install and subsequent helm upgrade fails operation in progress
+__label__aks_acr_pull_unauthorized ErrImagePull failed to fetch oauth2 token from login.microsoftonline.com or myacr.azurecr.io/oauth2/exchange 401
+__label__aks_acr_pull_unauthorized az aks update --attach-acr needed because AKS nodes return 401 pulling from *.azurecr.io
+__label__aks_node_notready_pleg NodeStatusUnknown on aks-spotpool-vmss000007 VM preempted or unhealthy in Azure
+__label__aks_csi_disk_file_storage AttachVolume.Attach failed for Azure Disk status BeingDetached stuck on Azure Compute backend
+__label__k8s_config_secret_missing kubectl get pods shows STATUS CreateContainerConfigError on newly deployed service
+__label__helm_resource_already_exists rendered manifests contain a resource that already exists ConfigMap fluent-bit-config
+__label__k8s_dns_service_network intermittent 5s DNS lookup delays inside pods ndots 5 conntrack race condition
+__label__k8s_pvc_volume_mount persistentvolumeclaim db-storage Pending failed to provision volume CSI controller unreachable
+__label__helm_webhook_api_deprecated deprecated Kubernetes API in helm chart templates fails against newer cluster API server
+__label__aks_node_notready_pleg AKS GPU node went NotReady after kernel panic or NVIDIA driver hang on VMSS instance
+__label__k8s_rbac_forbidden serviceaccount argocd-application-controller cannot patch resource deployments Forbidden RBAC
+__label__k8s_probe_failed pod checkout-7f8e9d-m2n1 Running but 0/1 Ready Unhealthy readiness probe
+__label__k8s_probe_failed Warning Unhealthy Readiness probe failed HTTP probe failed with statuscode 401 Unauthorized
+__label__k8s_image_pull_error Warning Failed kubelet Error ImageInspectError failed to inspect image layer digest mismatch
+__label__aks_lb_ingress_snat_network how to debug AKS LoadBalancer stuck on pending External IP or outbound SNAT port exhaustion
+__label__aks_upgrade_pdb_drain_failed node drain stuck on AKS upgrade Eviction blocked by PodDisruptionBudget in namespace logging
+__label__k8s_probe_failed Readiness probe configured on wrong port 80 instead of container listening port 8000
+__label__k8s_pvc_volume_mount Warning FailedAttachVolume AttachVolume.Attach failed volume attachment stuck detaching from previous node
+__label__k8s_oom_killed container killed with signal 9 SIGKILL Reason OOMKilled memory cgroup limit reached
+__label__aks_cni_subnet_ip_exhaustion why am I getting SubnetIsFull when scaling only 1 more node in AKS Azure CNI
+__label__aks_node_notready_pleg OS disk latency exceeding 200ms on AKS node triggering PLEG unhealthy NotReady flapping
+__label__k8s_probe_failed Warning Unhealthy Readiness probe failed HTTP probe failed with statuscode 503
+__label__aks_cni_subnet_ip_exhaustion VMSS NIC update failed SubnetIsFull does not have enough capacity for IP configurations
+__label__aks_csi_disk_file_storage AKS Azure Files CSI mount error cifs_mount failed w/return code = -13 storage key or firewall issue
+__label__aks_auth_kubelogin_kubeconfig check AKS authorized IP ranges private cluster status and AAD profile via az aks show
+__label__helm_template_values_error Error execution error at (api-chart/templates/secret.yaml:12:6) database.password is required via required function
+__label__k8s_dns_service_network nslookup kubernetes.default.svc.cluster.local fails with connection timed out no servers could be reached
+__label__aks_node_notready_pleg Event NodeNotReady kubelet on aks-workpool-112233-vmss000003 PLEG is not healthy
+__label__k8s_image_pull_error pod notification-svc-5b6c7d-q8w9 0/1 ImagePullBackOff unable to fetch container image
+__label__k8s_image_pull_error kubectl get pods shows ErrImagePull and ImagePullBackOff after deployment update
+__label__k8s_oom_killed System OOM encountered victim process java pid 14281 container memory cgroup out of memory
+__label__k8s_probe_failed Warning Unhealthy Readiness probe failed Client.Timeout exceeded awaiting headers
+__label__helm_webhook_api_deprecated Error UPGRADE FAILED failed calling webhook mservice.nya.io no endpoints available
+__label__k8s_probe_failed kubectl events shows repeated Warning Unhealthy Readiness probe failed on pod web-2
+__label__k8s_pending_scheduling Warning FailedScheduling 0/4 nodes are available 4 node(s) didn't match pod topology spread constraints
+__label__k8s_image_pull_error pod web-app-778899-abcde status ErrImagePull failed to resolve image tag
+__label__k8s_rbac_forbidden kubectl auth can-i list secrets --as=system:serviceaccount:prod:api returns no Forbidden
+__label__aks_auth_kubelogin_kubeconfig exec: "kubelogin": executable file not found in $PATH after running az aks get-credentials
+__label__aks_upgrade_pdb_drain_failed AKS cluster stuck in provisioningState: Failed after node pool upgrade timed out draining pod blocked by PodDisruptionBudget
+__label__helm_webhook_api_deprecated failed calling webhook rev.object.sidecar-injector.istio.io x509 certificate has expired or is not yet valid
+__label__k8s_pvc_volume_mount Warning ProvisioningFailed failed to provision volume with StorageClass fast-ssd storageclass.storage.k8s.io not found
+__label__k8s_dns_service_network pods cannot resolve internal kubernetes service names DNS lookup timed out on 10.96.0.10
+__label__aks_lb_ingress_snat_network check EnsuringLoadBalancerFailed events and Azure Load Balancer in MC_ resource group on AKS
+__label__aks_lb_ingress_snat_network Service type LoadBalancer EXTERNAL-IP stuck in <pending> Warning EnsuringLoadBalancerFailed on AKS
+__label__k8s_pending_scheduling 0/12 nodes are available 3 node(s) had untolerated taint {dedicated: gpu} 9 Insufficient cpu
+__label__k8s_dns_service_network why can't my pod resolve service DNS names or reach ClusterIP in kubernetes
+__label__helm_webhook_api_deprecated Error INSTALLATION FAILED unable to recognize "": no matches for kind "PodSecurityPolicy" in version "policy/v1beta1"
+__label__helm_resource_already_exists conflict during helm upgrade --install resource created by another release name
+__label__k8s_oom_killed State Waiting Reason CrashLoopBackOff Last State Terminated Reason OOMKilled Exit Code 137
+__label__k8s_crashloop_backoff Last State Terminated Reason StartError container failed to run binary exec format error CrashLoopBackOff
+__label__helm_operation_in_progress cannot upgrade helm chart because previous install hung and status is pending-install
+__label__k8s_oom_killed container process received SIGKILL 137 Reason OOMKilled memory limit 1536Mi
+__label__aks_lb_ingress_snat_network NSG on AKS node subnet blocking internet traffic to LoadBalancer service port 443
+__label__aks_lb_ingress_snat_network AKS outbound HTTPS calls randomly fail with connect timeout after surge in concurrent connections SNAT exhaustion
+__label__k8s_probe_failed Warning Unhealthy Liveness probe failed dial tcp 10.244.1.88:9090 i/o timeout
+__label__aks_nodepool_scale_quota AKS autoscaler reaches max-count or fails on Azure Compute quota check
+__label__aks_nodepool_scale_quota cluster-autoscaler FailedToScaleUpGroup failed to increase node group size Azure subscription vCPU quota exceeded
+__label__k8s_oom_killed kubectl get pods shows OOMKilled on image-resizer container during peak load
+__label__helm_webhook_api_deprecated OPA Gatekeeper validating webhook denied or timed out during helm upgrade --install
+__label__aks_node_notready_pleg check kubelet logs and node events for NotReady AKS worker node
+__label__aks_workload_identity_keyvault AADSTS700212 No matching federated identity record found for presented assertion subject on AKS
+__label__helm_repo_chart_not_found helm upgrade failed chart version 3.5.2 not found in local repo cache need helm repo update
+__label__k8s_pending_scheduling 0/6 nodes are available 3 Insufficient cpu 3 Insufficient memory FailedScheduling
+__label__k8s_image_pull_error Warning Failed Failed to pull image ghcr.io/acme/api:v9.9.9 rpc error code NotFound manifest unknown
+__label__aks_nodepool_scale_quota AKS nodepool provisioningState Failed Code OperationNotAllowed regional Total Regional vCPUs quota limit reached
+__label__k8s_probe_failed Warning Unhealthy Readiness probe failed Get https://10.244.4.12:8443/readyz remote error tls handshake failure
+__label__k8s_oom_killed Last State Terminated Reason OOMKilled container consumed more than 4Gi memory limit
+__label__helm_hook_atomic_timeout helm upgrade --wait --timeout 5m0s failed timed out waiting for the condition pods not Ready
+__label__aks_node_notready_pleg aks-pool1-889900-vmss000002 Ready=False KubeletNotReady runtime network not ready
+__label__aks_lb_ingress_snat_network internal LoadBalancer annotation typo azure-load-balancer-internal leaving EXTERNAL-IP pending or public
+__label__k8s_rbac_forbidden operator pod crashing because ServiceAccount lacks ClusterRoleBinding to watch custom resources Forbidden
+__label__aks_workload_identity_keyvault 403 AccessDenied reading certificate from Azure Key Vault via Secrets Store CSI on AKS
+__label__aks_cni_subnet_ip_exhaustion Subnet prod-aks-snet /25 ran out of IPv4 addresses during deployment rollout on Azure CNI
+__label__aks_upgrade_pdb_drain_failed AKS auto-upgrade channel patch failed overnight due to PodDrainFailure on elastic-master PDB
+__label__aks_csi_disk_file_storage AttachVolume.Attach failed for volume pvc-azdisk rpc error csi.azuredisk.storage.azure.com disk and node are in different availability zones
+__label__aks_upgrade_pdb_drain_failed max-surge 33% during az aks nodepool upgrade failed to allocate surge VMs in region
+__label__aks_auth_kubelogin_kubeconfig dial tcp *.azmk8s.io:443 i/o timeout blocked by AKS API server authorized IP firewall
+__label__k8s_config_secret_missing pod payment-gateway-5c6d7e-m8n9 0/1 CreateContainerConfigError secret tls-client-cert not found
+__label__k8s_oom_killed Out of memory Killed process dotnet in pod billing-api-9a8b7c-p4q5 OOMKilled
+__label__k8s_rbac_forbidden troubleshoot 403 Forbidden RBAC RoleBinding ClusterRoleBinding for Kubernetes ServiceAccount
+__label__k8s_probe_failed Warning Unhealthy TCP probe failed dial tcp 10.244.3.91:5432 connect connection refused
+__label__helm_operation_in_progress helm history shows latest revision status pending-upgrade and helm refuses to deploy
+__label__k8s_dns_service_network how to debug kubernetes service unreachable empty endpoints or CoreDNS failure
+__label__helm_operation_in_progress fix stuck helm secret sh.helm.release.v1 when another operation is in progress
+__label__helm_operation_in_progress release secret sh.helm.release.v1.orders.v14 locked in pending-upgrade state
+__label__aks_workload_identity_keyvault SecretProviderClass mount failed on AKS Key Vault firewall blocks public access and private link missing
+__label__aks_nodepool_scale_quota az aks nodepool scale returned error AllocationFailed insufficient host capacity in Azure region
+__label__aks_csi_disk_file_storage MountVolume.SetUp failed for volume pvc-azfile driver file.csi.azure.com mount error(13): Permission denied Azure Storage firewall
+__label__helm_repo_chart_not_found helm search repo returns No results found because local repository index is outdated
+__label__helm_operation_in_progress Error UNINSTALL FAILED another operation (install/upgrade/rollback) is in progress on helm release
+__label__k8s_pending_scheduling pod stuck Pending nodeSelector disktype=nvme does not match any node labels in cluster
+__label__k8s_config_secret_missing Error couldn't find key DATABASE_URL in Secret prod/postgres-secret CreateContainerConfigError
+__label__aks_nodepool_scale_quota cluster-autoscaler status shows Backoff scaling up nodepool1 QuotaExceeded in Azure Compute
+__label__aks_acr_pull_unauthorized Failed to pull image mycorpprod.azurecr.io/payments/api:v1.4.2 rpc error desc failed to authorize 401 Unauthorized
+__label__aks_cni_subnet_ip_exhaustion Failed to create pod sandbox rpc error desc failed to setup network for sandbox azure-vnet IP pool empty
+__label__aks_nodepool_scale_quota pods stuck Pending and AKS cluster autoscaler cannot add new nodes due to Azure vCPU quota exceeded
+__label__helm_hook_atomic_timeout how to debug helm pre-upgrade hook failure or --atomic --wait timeout
+__label__aks_lb_ingress_snat_network outbound connection drops from AKS pods due to SNAT port exhaustion need NAT Gateway or more outbound IPs
+__label__k8s_oom_killed why was my pod terminated with exit code 137 and reason OOMKilled
+__label__k8s_config_secret_missing pod frontend-ssr-4d5e6f-p1r2 stuck in CreateContainerConfigError missing configmap ssr-config
+__label__k8s_pending_scheduling Warning FailedScheduling 0/3 nodes are available 3 node(s) had untolerated taint {node.kubernetes.io/unschedulable: }
+__label__aks_node_notready_pleg outbound connectivity to AKS API server tunnel Konnectivity/kas lost from worker node Kubelet stopped posting status
+__label__aks_upgrade_pdb_drain_failed UpgradeFailed surge node creation failed during az aks upgrade due to QuotaExceeded or SubnetIsFull
+__label__k8s_oom_killed pod data-pipeline-7f8a9b-w4q8 killed with Reason OOMKilled Exit Code 137
+__label__helm_template_values_error executing chart/templates/pdb.yaml at <.Values.pdb.minAvailable> nil pointer evaluating interface {}
+__label__k8s_config_secret_missing kubelet failed to generate container config configmapKeyRef key REDIS_HOST missing
+__label__aks_upgrade_pdb_drain_failed Cannot evict pod as it would violate the pod's disruption budget disruptionsAllowed: 0 blocking AKS node image upgrade
+__label__helm_template_values_error helm --set flag parsed numeric string as scientific notation float breaking template string field
+__label__aks_auth_kubelogin_kubeconfig failed to refresh token: azurecli credential failed: Please run 'az login' to setup account kubelogin AKS
+__label__aks_csi_disk_file_storage verify Azure Disk state and CSI driver logs for AKS storage mount issues
+__label__helm_resource_already_exists helm chart install blocked by leftover ClusterRole and ValidatingWebhookConfiguration from old uninstall
+__label__k8s_config_secret_missing pod api-7d8e9f-x1y2 stuck in CreateContainerConfigError configmap feature-flags not found
+__label__aks_upgrade_pdb_drain_failed PodDrainFailure error code during scheduled AKS maintenance window auto-upgrade
+__label__aks_upgrade_pdb_drain_failed AKS node image upgrade failed Code PodDrainFailure pod stuck with finalizer or strict disruption budget
+__label__k8s_pvc_volume_mount Warning FailedMount MountVolume.SetUp failed for volume config-vol subpath directory mount failed
+__label__aks_acr_pull_unauthorized az acr repository exists but AKS pod gets 401 Unauthorized from azurecr.io
+__label__aks_workload_identity_keyvault Key Vault Secrets Store CSI provider failed to process mount request in kube-system
+__label__k8s_oom_killed pod pdf-renderer-4b5c6d-x7y8 status OOMKilled exit 137 after processing large file
+__label__aks_acr_pull_unauthorized Failed to pull image retailacr.azurecr.io/checkout:v3.8.0 http status 401 Unauthorized
+__label__k8s_image_pull_error State Waiting Reason ImagePullBackOff Back-off pulling image docker.io/org/service:v2.4.1
+__label__helm_hook_atomic_timeout helm upgrade failed waiting for Deployment rollout to finish 1 old replicas are pending termination
+__label__helm_webhook_api_deprecated unable to recognize manifest no matches for kindIssuer in version cert-manager.io/v1
+__label__aks_csi_disk_file_storage troubleshoot AKS persistent volume attach and mount errors on Azure Disk and Azure Files CSI
+__label__k8s_probe_failed Readiness probe failed command cat /tmp/healthy No such file or directory
+__label__k8s_crashloop_backoff container entrypoint exited code 255 fatal configuration parse error CrashLoopBackOff
+__label__helm_hook_atomic_timeout test hook failed during helm test release-name job returned non-zero exit code
+__label__k8s_image_pull_error pod cron-cleanup-283910-xk2 stuck in ErrImagePull wrong image name typo in deployment yaml
+__label__k8s_rbac_forbidden controller pod logs failed to list *v1.Secret secrets is forbidden User system:serviceaccount:default:default
+__label__aks_acr_pull_unauthorized check ACR tags and AKS AcrPull permissions when azurecr.io image pull fails
+__label__aks_cni_subnet_ip_exhaustion AKS node pool scale failed with SubnetIsFull on Azure CNI VNet subnet
+__label__helm_operation_in_progress status pending-rollback on helm release api-gateway preventing new chart upgrade
+__label__k8s_dns_service_network dial tcp 10.96.200.15:9090 connect no route to host internal service communication broken
+__label__helm_repo_chart_not_found Error chart cert-manager version v1.99.0 not found in jetstack repository
+__label__aks_upgrade_pdb_drain_failed fix PodDisruptionBudget disruptionsAllowed 0 and re-run az aks upgrade to clear Failed state
+__label__k8s_pvc_volume_mount MountVolume.NewMounter initialization failed volume plugin not found
+__label__k8s_pending_scheduling 0/5 nodes are available 5 node(s) had untolerated taint {criticalAddonsOnly=true:NoExecute}
+__label__helm_webhook_api_deprecated Error UPGRADE FAILED current release manifest contains removed kubernetes api(s) for this kubernetes version HorizontalPodAutoscaler autoscaling/v2beta1
+__label__aks_csi_disk_file_storage diagnose disk.csi.azure.com and file.csi.azure.com errors on AKS cluster
+__label__aks_auth_kubelogin_kubeconfig kubectl get nodes times out against AKS API server because office VPN IP changed and authorizedIpRanges blocked it
+__label__helm_operation_in_progress recover helm release from pending-upgrade another operation install upgrade rollback is in progress
+__label__helm_template_values_error Error parse error at (chart/templates/notes.txt:8) undefined variable $releaseName
+__label__aks_acr_pull_unauthorized check ACR integration and AcrPull RBAC between AKS cluster and Azure Container Registry
+__label__k8s_config_secret_missing State Waiting Reason CreateContainerConfigError Message secret sentry-dsn not found
+__label__helm_resource_already_exists ClusterRole prometheus-server exists and cannot be imported into the current release invalid ownership metadata
+__label__aks_lb_ingress_snat_network service.beta.kubernetes.io/azure-load-balancer-ipv4 static IP not in MC_ resource group authorization failed
+__label__aks_upgrade_pdb_drain_failed troubleshoot failed az aks upgrade PodDrainFailure and PodDisruptionBudget blocks
+__label__k8s_image_pull_error Warning Failed Error ErrImagePull failed to pull and unpack image quay.io/team/worker:latest
+__label__aks_csi_disk_file_storage private endpoint Azure Storage Account file.core.windows.net DNS not resolving to private IP on AKS Azure File mount
+__label__helm_operation_in_progress Error UPGRADE FAILED another operation (install/upgrade/rollback) is in progress
+__label__k8s_oom_killed golang service memory leak hit 1024Mi limit and terminated with Reason OOMKilled
+__label__k8s_config_secret_missing container waiting Reason CreateContainerConfigError envFrom secretRef stripe-keys not found
+__label__aks_auth_kubelogin_kubeconfig refresh AKS kubeconfig with az aks get-credentials and kubelogin convert-kubeconfig
+__label__k8s_dns_service_network NetworkPolicy blocking ingress traffic from ingress-nginx namespace to app pods
+__label__helm_hook_atomic_timeout helm release marked failed because post-install hook timed out waiting for condition
+__label__aks_auth_kubelogin_kubeconfig kubectl hangs then prints dial tcp :443 i/o timeout reaching *.hcp.eastus2.azmk8s.io authorized IP ranges
+__label__k8s_rbac_forbidden 403 Forbidden Kubernetes API server rejected watch on configmaps for serviceaccount workflow-runner
+__label__aks_auth_kubelogin_kubeconfig kubectl fails with exec plugin kubelogin returned exit status 1 on AKS cluster
+__label__helm_hook_atomic_timeout pre-rollback hook failed preventing clean helm rollback completion
+__label__k8s_pvc_volume_mount Multi-Attach error for volume ReadWriteOnce PVC cannot mount on two nodes at once
+__label__helm_webhook_api_deprecated Error UPGRADE FAILED cannot patch object with removed API PodDisruptionBudget policy/v1beta1 need helm-mapkubeapis
+__label__aks_acr_pull_unauthorized Warning Failed kubelet Failed to pull image acmeprodacr.azurecr.io/orders:v5 401 Unauthorized
+__label__helm_repo_chart_not_found no cached repo found try helm repo update before running helm install
+__label__k8s_rbac_forbidden Forbidden User system:serviceaccount:jenkins:agent cannot create deployments.apps in namespace dev
+__label__k8s_rbac_forbidden Error from server (Forbidden) clusterroles.rbac.authorization.k8s.io is forbidden attempt to grant extra privileges
+__label__k8s_oom_killed pod graphql-gateway-8e9f0a-m1n2 OOMKilled every hour as RSS memory climbs
+__label__k8s_pending_scheduling 0/4 nodes are available 4 node(s) had untolerated taint {spot=true:NoSchedule}
+__label__k8s_crashloop_backoff Container analytics-engine terminated exit code 139 segmentation fault CrashLoopBackOff
+__label__aks_lb_ingress_snat_network AKS egress connections dropping under load AllocatedSnatPorts at 100% on Standard Load Balancer
+__label__k8s_oom_killed check memory metrics and logs for pod killed with OOMKilled 137
+__label__aks_auth_kubelogin_kubeconfig AADSTS50076 Multi-factor authentication required kubelogin non-interactive service principal login to AKS failed
+__label__aks_cni_subnet_ip_exhaustion Warning FailedCreatePodSandBox CNS returned error NoAvailableAddresses on AKS node
+__label__helm_webhook_api_deprecated cert-manager webhook pod not ready causing helm install to fail calling webhook.cert-manager.io
+__label__aks_lb_ingress_snat_network Service EXTERNAL-IP remains <pending> on AKS static public IP already associated with another frontend IP configuration
+__label__aks_acr_pull_unauthorized Failed to pull image contosoacr.azurecr.io/platform/worker:2.0.1 unauthorized authentication required
+__label__helm_webhook_api_deprecated webhook service has 0 active endpoints causing helm upgrade Internal error occurred failed calling webhook
+__label__k8s_oom_killed Last State Terminated Reason OOMKilled Exit Code 137 container exceeded memory limit
+__label__k8s_probe_failed Readiness probe failed HTTP probe failed with statuscode 500 pod removed from service endpoints
+__label__aks_node_notready_pleg ContainerRuntimeUnhealthy containerd failed health check on AKS nodepool instance
+__label__aks_acr_pull_unauthorized az aks check-acr failed Can not pull image from prodacr.azurecr.io 401 Unauthorized
+__label__k8s_oom_killed pod cache-warmer-77d88e-k4j2 failed with OOMKilled memory limit exceeded
+__label__k8s_dns_service_network check CoreDNS logs and service endpoints when internal DNS resolution fails
+__label__k8s_crashloop_backoff Warning BackOff Back-off 40s restarting failed containerscheduler in pod scheduler-6c7d8e-r3n5
+__label__k8s_rbac_forbidden Kubernetes client ApiException (403) Reason Forbidden secrets is forbidden for default serviceaccount
+__label__aks_lb_ingress_snat_network verify Azure LoadBalancer frontend IP backend pool and SNAT metrics for AKS
+__label__k8s_crashloop_backoff State Waiting Reason CrashLoopBackOff Last State Terminated Exit Code 143
+__label__helm_webhook_api_deprecated Internal error occurred: failed calling webhook webhook.cert-manager.io: Post https://cert-manager-webhook.cert-manager.svc:443/mutate: no endpoints available for service
+__label__k8s_oom_killed kubernetes container killed due to out of memory exit code 137 OOMKilled
+__label__helm_hook_atomic_timeout deployment rollout exceeded helm --timeout 300s because PVC or image pull stalled
+__label__aks_csi_disk_file_storage pod ContainerCreating on AKS driver file.csi.azure.com mount failed exit status 32
+__label__k8s_image_pull_error Warning Failed Failed to pull image docker.io/bitnami/redis:badtag manifest unknown
+__label__k8s_probe_failed Warning Unhealthy Liveness probe failed gRPC health probe status NOT_SERVING
+__label__k8s_pvc_volume_mount statefulset pod-0 stuck ContainerCreating unable to attach or mount persistent volume claim
+__label__k8s_rbac_forbidden jobs.batch is forbidden User system:serviceaccount:etl:scheduler cannot create resource jobs in namespace etl
+__label__aks_auth_kubelogin_kubeconfig fix kubectl Unauthorized and kubelogin errors on Azure AKS cluster
+__label__k8s_image_pull_error State Waiting Reason ErrImagePull rpc error desc failed to resolve reference manifest unknown
+__label__k8s_config_secret_missing State Waiting Reason CreateContainerConfigError missing ConfigMap or Secret key reference
+__label__aks_nodepool_scale_quota cluster-autoscaler pod in kube-system logging Azure ARM 409 QuotaExceeded
+__label__helm_repo_chart_not_found verify available chart versions when helm install reports failed to download
+__label__aks_lb_ingress_snat_network check az network lb list in MC_ group and kubectl describe svc for AKS LoadBalancer issues
+__label__k8s_image_pull_error State Waiting Reason ImagePullBackOff error pulling image configuration download failed
+__label__aks_cni_subnet_ip_exhaustion Code SubnetIsFull cannot pre-allocate 31 secondary IP configurations on VMSS NIC for AKS node
+__label__k8s_pending_scheduling Warning FailedScheduling 0/2 nodes are available 2 node(s) had untolerated taint {node-role.kubernetes.io/control-plane: }
+__label__helm_operation_in_progress helm status reports pending-upgrade for over an hour how to inspect and recover
+__label__k8s_pvc_volume_mount Warning FailedMount Unable to attach or mount volumes unmounted volumes data timed out waiting for the condition
+__label__k8s_dns_service_network ClusterIP 10.96.45.19 port 80 connection refused kube-proxy iptables rules or wrong targetPort
+__label__helm_hook_atomic_timeout Release api-server failed and has been uninstalled due to atomic being set timed out waiting for the condition
+__label__helm_repo_chart_not_found failed to fetch https://charts.jetstack.io/index.yaml x509 certificate or DNS lookup error during helm repo update
+__label__helm_hook_atomic_timeout hook-delete-policy before-hook-creation missing so failed hook Job blocks subsequent helm upgrade
+__label__k8s_config_secret_missing pod auth-api 0/1 CreateContainerConfigError configmap oidc-settings not found
+__label__k8s_pending_scheduling FailedScheduling pod requests 32Gi memory but largest worker node has 16Gi allocatable
+__label__aks_csi_disk_file_storage Azure Files NFS v4.1 mount failed on AKS pod VNet subnet not whitelisted on Azure Storage Account firewall
+__label__aks_node_notready_pleg PLEG is not healthy: pleg was last seen active 4m12s ago; threshold is 3m0s on AKS node
+__label__k8s_image_pull_error Failed to pull image 123456789012.dkr.ecr.us-east-1.amazonaws.com/backend:v5 no basic auth credentials
+__label__k8s_dns_service_network pod DNS queries to external domains return SERVFAIL from kube-dns 10.96.0.10
+__label__k8s_probe_failed Warning Unhealthy Startup probe failed HTTP probe failed with statuscode 503
+__label__k8s_pvc_volume_mount my pod is stuck in ContainerCreating because volume mount timed out waiting for the condition
+__label__helm_resource_already_exists Unable to continue with install Namespace monitoring exists and lacks Helm ownership metadata
+__label__aks_acr_pull_unauthorized ImagePullBackOff azurecr.io authentication required missing attach-acr on AKS cluster
+__label__aks_nodepool_scale_quota az aks scale -g prod-rg -n prod-aks --node-count 12 failed with Code QuotaExceeded
+__label__k8s_pvc_volume_mount Warning FailedMount timed out waiting for the condition mounting persistent volume
+__label__helm_repo_chart_not_found helm dependency build failed Chart.lock hash does not match Chart.yaml dependencies
+__label__k8s_crashloop_backoff Warning BackOff pod billing-consumer-0 back-off restarting failed container consumer
+__label__aks_cni_subnet_ip_exhaustion check used IP configurations on AKS subnet with az network vnet subnet show
+__label__aks_csi_disk_file_storage Azure Storage firewall blocking AKS subnet from mounting Azure File CSI volume
+__label__k8s_pending_scheduling why is my pod Pending with 0/4 nodes available untolerated taint
+__label__k8s_crashloop_backoff State Waiting Reason CrashLoopBackOff restartCount 32 last termination reason Error
+__label__aks_node_notready_pleg Node aks-nodepool1-12345678-vmss000002 status is now: NodeNotReady
+__label__helm_hook_atomic_timeout Error INSTALLATION FAILED post-install hooks failed warning: Hook post-install job/seed-data failed
+__label__aks_cni_subnet_ip_exhaustion Azure Virtual Network subnet exhausted secondary IPs on AKS VMSS NICs SubnetIsFull
+__label__aks_lb_ingress_snat_network EnsuringLoadBalancerFailed Subnet / VNet custom NSG or Azure Policy denied PublicIPAddress creation on AKS
+__label__k8s_dns_service_network Service selector app=web-v1 does not match Deployment pods labeled app=web-v2 empty endpoints
+__label__k8s_crashloop_backoff container dies right after starting and kubectl shows CrashLoopBackOff
+__label__k8s_rbac_forbidden Error from server (Forbidden) nodes is forbidden User developer@corp.com cannot list resource nodes at cluster scope
+__label__k8s_dns_service_network CoreDNS pods in kube-system crashing or returning SERVFAIL for cluster.local DNS queries
+__label__k8s_config_secret_missing CreateContainerConfigError typo in secretName db-creds-prod vs db-cred-prod
+__label__aks_auth_kubelogin_kubeconfig dial tcp 52.168.44.19:443 connect i/o timeout AKS API server authorized IP ranges whitelist mismatch
+__label__helm_repo_chart_not_found Error found in Chart.yaml, but missing in charts/ directory: redis, postgresql run helm dependency build
+__label__aks_csi_disk_file_storage disk.csi.azure.com ProvisioningFailed ZRS not supported in selected region or SKU
+__label__k8s_config_secret_missing Error failed to prepare container environment secret aws-s3-keys not found CreateContainerConfigError
+__label__aks_auth_kubelogin_kubeconfig kubelogin convert-kubeconfig -l azurecli needed for non-interactive kubectl auth on AKS
+__label__k8s_image_pull_error Failed to pull image quay.io/acme/agent:v2.1 unauthorized access to the requested resource is not authorized
+__label__helm_operation_in_progress CI deployment blocked by helm error another operation (install/upgrade/rollback) is in progress
+__label__k8s_pending_scheduling pod gpu-worker Pending 0/5 nodes are available 5 Insufficient nvidia.com/gpu
+__label__aks_nodepool_scale_quota VMSS expansion failed in MC_ resource group exceeding approved standardFSv2Family Cores quota
+__label__aks_acr_pull_unauthorized ACR firewall denying AKS NAT gateway outbound IP during image pull 403 Forbidden
+__label__k8s_crashloop_backoff pod auth-service-7c8d9e-k2p1 status CrashLoopBackOff after bad flag passed to binary
+__label__aks_auth_kubelogin_kubeconfig AKS local accounts disabled (--disable-local-accounts) az aks get-credentials --admin fails
+__label__k8s_probe_failed why is my pod restarting with Container failed liveness probe will be restarted
+__label__k8s_crashloop_backoff Back-off 1m20s restarting failed container catalog-api in pod catalog-api-4c5d6e-p9m2
+__label__aks_workload_identity_keyvault DefaultAzureCredential failed in AKS pod WorkloadIdentityCredential authentication unavailable
+__label__helm_template_values_error executing chart/templates/cronjob.yaml at <.Values.schedule.cron> nil pointer evaluating interface {}
+__label__aks_upgrade_pdb_drain_failed PodDisruptionBudget with maxUnavailable: 0 prevents AKS node drain during az aks nodepool upgrade --node-image-only
+__label__aks_auth_kubelogin_kubeconfig API server connection timeout on AKS cluster with authorized-ip-ranges enabled
+__label__helm_hook_atomic_timeout helm upgrade --wait hung for 5 minutes and failed with context deadline exceeded timed out waiting for the condition
+__label__helm_webhook_api_deprecated Internal error occurred failed calling webhook istio-sidecar-injector connection refused
+__label__helm_resource_already_exists label validation error missing key app.kubernetes.io/managed-by must be set to Helm
+__label__helm_operation_in_progress helm deploy aborted halfway now every upgrade fails with operation in progress
+__label__aks_csi_disk_file_storage csi-azuredisk-controller error AttachDisk failed CannotAttachDiskToVm max data disks limit reached on AKS node
+__label__aks_nodepool_scale_quota Code: QuotaExceeded Message: Operation could not be completed as it results in exceeding approved standardDSv3Family Cores quota
+__label__k8s_pvc_volume_mount FailedMount MountVolume.WaitForAttach failed for volume pvc-998877 device path never appeared
+__label__aks_auth_kubelogin_kubeconfig kubelogin error failed to acquire token from Azure CLI token cache expired
+__label__aks_csi_disk_file_storage zonal Azure Disk LRS pinned to zone 1 while AKS pod tolerates only zone 3 nodes
+__label__k8s_image_pull_error pod stuck waiting with ErrImagePull after pushing wrong tag name to CI
+__label__aks_workload_identity_keyvault Key Vault access policy vs Azure RBAC permission denied 403 reading secret from AKS pod
+__label__k8s_probe_failed Warning Unhealthy Readiness probe failed command pg_isready -U postgres timed out
+__label__aks_node_notready_pleg VMSS instance in MC_ resource group stopped or degraded causing AKS node NotReady
+__label__aks_acr_pull_unauthorized Error ErrImagePull myacr.azurecr.io/web/frontend:sha-8821a unauthorized authentication required visit https://aka.ms/acr/authorization
+__label__aks_lb_ingress_snat_network public LoadBalancer creation blocked on private AKS cluster without subnet permissions
+__label__helm_hook_atomic_timeout pre-install hook job schema-migration exited with error blocking helm chart installation
+__label__k8s_image_pull_error State Waiting Reason ImagePullBackOff no matching manifest for linux/arm64 in the manifest list entries
+__label__aks_nodepool_scale_quota AKS nodepool expansion blocked by regional vCPU family quota limit
+__label__aks_node_notready_pleg how to debug an AKS worker node that went NotReady or has PLEG is not healthy
+__label__helm_resource_already_exists helm install ingress-nginx failed IngressClass nginx exists and cannot be imported invalid ownership metadata
+__label__aks_cni_subnet_ip_exhaustion fix AKS Azure CNI IP exhaustion and SubnetIsFull error
+__label__aks_nodepool_scale_quota ScaleVMSS failed ZonalAllocationFailed Allocation failed We do not have sufficient capacity for the requested VM size in this zone
+__label__helm_template_values_error Error UPGRADE FAILED template worker/templates/hpa.yaml:15:22 executing at <eq .Values.env "prod"> error calling eq incompatible types
+__label__aks_nodepool_scale_quota AKS nodepool2 provisioningState Failed VMSS failed to allocate 5 instances QuotaExceeded
+__label__aks_acr_pull_unauthorized ACR private endpoint DNS resolution or firewall blocking AKS node pool from pulling azurecr.io image
+__label__helm_operation_in_progress first helm install timed out and left release in pending-install another operation is in progress
+__label__k8s_config_secret_missing CreateContainerConfigError deployed pod before creating required Secret in namespace
+__label__k8s_image_pull_error image pull failed because container built for amd64 only on arm64 node ImagePullBackOff
+__label__helm_template_values_error Error failed to parse values-prod.yaml yaml line 18 found duplicate key env
+__label__aks_workload_identity_keyvault verify azure.workload.identity/use=true label and federated credential issuer trailing slash
+__label__aks_node_notready_pleg why did my AKS node suddenly become NotReady with PLEG was last seen active 5m ago
+__label__aks_nodepool_scale_quota troubleshoot AKS node pool provisioning failure and cluster-autoscaler errors
+__label__k8s_config_secret_missing pod worker-8a9b0c-q2w3 waiting in CreateContainerConfigError missing configmap worker-env
+__label__helm_webhook_api_deprecated failed calling webhook prometheusrulemutate.monitoring.coreos.com dial tcp connection refused
+__label__k8s_dns_service_network curl http://payments.prod.svc.cluster.local times out from frontend pod NetworkPolicy ingress drop
+__label__helm_template_values_error values.schema.json validation failed replicas Invalid type. Expected: integer, given: string
+__label__helm_hook_atomic_timeout Error INSTALLATION FAILED pre-install hooks failed job init-vault-secrets timed out
+__label__helm_operation_in_progress another operation (install/upgrade/rollback) is in progress after CI pipeline was canceled mid-deploy
+__label__aks_workload_identity_keyvault AADSTS700016 clientId in azure.workload.identity/client-id annotation belongs to wrong tenant or deleted UAMI
+__label__aks_auth_kubelogin_kubeconfig You must be logged in to the server ( the server has asked for the client to provide credentials ) on AKS Entra RBAC
+__label__helm_resource_already_exists annotation validation error meta.helm.sh/release-name mismatch between two helm releases sharing resource name
+__label__aks_workload_identity_keyvault how to debug AKS Azure Workload Identity AADSTS70021 or Key Vault Secrets Store CSI error
+__label__helm_operation_in_progress Error ROLLBACK FAILED another operation (install/upgrade/rollback) is in progress
+__label__aks_workload_identity_keyvault Secrets Store CSI Driver failed to fetch secret db-password SecretNotFound in Azure Key Vault
+__label__k8s_rbac_forbidden User system:serviceaccount:kube-system:external-dns cannot list resource ingresses.networking.k8s.io Forbidden
+__label__aks_csi_disk_file_storage Azure File share mount failed mount error(115) Operation now in progress SMB 445 unreachable from AKS
+__label__helm_template_values_error troubleshoot helm values.yaml override and template rendering failures
+__label__k8s_oom_killed Memory cgroup out of memory Killed process 19 (python3) total-vm rss exceeded limit OOMKilled
+__label__k8s_rbac_forbidden my pod gets 403 Forbidden when calling the Kubernetes API with its ServiceAccount
+__label__helm_webhook_api_deprecated failed calling webhook validation.gatekeeper.sh context deadline exceeded during helm upgrade
+__label__helm_hook_atomic_timeout increase helm --timeout or fix failing pods when --atomic triggers automatic rollback
+__label__aks_node_notready_pleg Warning NodeHasDiskPressure AKS node OS disk 92% full evicting pods status DiskPressure True
+__label__aks_cni_subnet_ip_exhaustion Azure CNI traditional networking consumed all 251 usable IPs in /24 subnet across 8 AKS nodes
+__label__k8s_dns_service_network dial tcp lookup postgres.db.svc.cluster.local on 10.96.0.10:53 read udp i/o timeout CoreDNS
+__label__helm_resource_already_exists check existing resource labels and annotations when helm reports resource already exists
+__label__helm_hook_atomic_timeout BackoffLimitExceeded on helm pre-upgrade migration job in namespace prod
+__label__k8s_probe_failed Liveness probe failed TCP socket check on port 6379 timed out
+__label__aks_csi_disk_file_storage AKS pod stuck waiting on Azure Disk detach from previous VMSS instance after node failover
+__label__k8s_crashloop_backoff why does my kubernetes pod keep restarting in CrashLoopBackOff with exit code 1
+__label__aks_lb_ingress_snat_network outbound NAT connections failing intermittently from AKS worker nodes SNAT exhaustion
+__label__helm_operation_in_progress kubectl get secrets -l owner=helm shows latest version secret stuck in pending-upgrade
+__label__aks_lb_ingress_snat_network kubectl get svc shows EXTERNAL-IP <pending> for 30 minutes on AKS cluster
+__label__k8s_oom_killed memory usage spiked past container limit causing kernel OOMKilled restart
+__label__k8s_pending_scheduling Warning FailedScheduling 0/5 nodes are available 5 node(s) had volume node affinity conflict
+__label__aks_acr_pull_unauthorized pods on AKS stuck in ImagePullBackOff pulling from privateacr.azurecr.io after creating new ACR
+__label__k8s_crashloop_backoff deployment rollout stalled because new replica pods enter CrashLoopBackOff with exit code 1
+__label__aks_upgrade_pdb_drain_failed az aks nodepool upgrade failed eviction of pod zookeeper-0 denied by PodDisruptionBudget minAvailable=3 with 3 replicas
+__label__k8s_probe_failed kubectl describe pod shows Warning Unhealthy Readiness probe failed statuscode 404 on /health
+__label__helm_template_values_error inspect rendered manifests with helm template --debug and helm lint for values errors
+__label__helm_operation_in_progress helm status shows Status pending-upgrade Description Preparing upgrade stuck for 3 hours
+__label__k8s_pending_scheduling statefulset pod-2 stuck in Pending no nodes satisfy resource requests and taints
+__label__aks_node_notready_pleg worker node aks-prod-vmss000006 unresponsive NotReady pods stuck Terminating on node
+__label__k8s_dns_service_network pod cannot reach external HTTPS endpoint because egress NetworkPolicy blocks 0.0.0.0/0
+__label__aks_csi_disk_file_storage PVC using disk.csi.azure.com stuck because StorageClass used Immediate instead of WaitForFirstConsumer across zones
+__label__k8s_crashloop_backoff Last State Terminated Reason Error Exit Code 127 command not found container keeps crashing
+__label__aks_node_notready_pleg inspect VMSS instance state in MC_ resource group for NotReady AKS node
+__label__aks_nodepool_scale_quota cannot add GPU nodepool to AKS cluster standardNCASv3_T4Family Cores quota is 0
+__label__k8s_oom_killed Out of memory in container celery-worker OOMKilled exit code 137
+__label__aks_node_notready_pleg troubleshoot AKS node NotReady DiskPressure and Kubelet stopped posting node status
+__label__k8s_rbac_forbidden Error from server (Forbidden) horizontalpodautoscalers.autoscaling is forbidden cannot get resource
+__label__helm_webhook_api_deprecated how to fix helm failed calling webhook or no matches for kind deprecated API error
+__label__helm_operation_in_progress helm deployment locked in pending-upgrade state inspect helm history and status
+__label__k8s_pvc_volume_mount why is my pod stuck in ContainerCreating with Unable to attach or mount volumes
+__label__aks_nodepool_scale_quota cluster-autoscaler logs CloudProviderError QuotaExceeded standardDadsv5Family Cores current limit 100 additional required 16
+__label__k8s_rbac_forbidden User system:serviceaccount:monitoring:prometheus cannot list resource endpoints at the cluster scope RBAC Forbidden
+__label__k8s_image_pull_error Warning Failed Failed to pull image harbor.internal.corp/payments/svc:1.8.0 x509 certificate signed by unknown authority
+__label__aks_upgrade_pdb_drain_failed check kubectl get pdb -A and az aks show provisioningState when AKS upgrade fails
+__label__k8s_pending_scheduling pod kafka-2 stuck in Pending requiredDuringSchedulingIgnoredDuringExecution anti-affinity
+__label__aks_upgrade_pdb_drain_failed diagnose AKS cluster upgrade and node-image upgrade failures with az aks and kubectl
+__label__aks_nodepool_scale_quota standardEv4Family Cores quota 50/50 exhausted blocking AKS node pool scale out
+__label__k8s_pvc_volume_mount Warning FailedScheduling pod has unbound immediate PersistentVolumeClaims pvc-uploads
+__label__k8s_oom_killed init container db-seed terminated with Reason OOMKilled exit code 137
+__label__aks_node_notready_pleg NodeHasPIDPressure or MemoryPressure True on AKS VMSS worker node leading to NotReady
+__label__aks_lb_ingress_snat_network debug AKS LoadBalancer pending external IP NSG rules and SNAT exhaustion
+__label__aks_acr_pull_unauthorized verify AKS to ACR connectivity and permissions using az aks check-acr
+__label__aks_workload_identity_keyvault fix Azure Workload Identity federated credential and Key Vault CSI mount failure on AKS
+__label__helm_operation_in_progress release cert-manager stuck in pending-upgrade state after client timeout
+__label__k8s_config_secret_missing Warning Failed Error configmap envoy-bootstrap not found CreateContainerConfigError
+__label__aks_lb_ingress_snat_network troubleshoot AKS Service type LoadBalancer stuck Pending and EnsuringLoadBalancerFailed
+__label__helm_hook_atomic_timeout Error UPGRADE FAILED pre-upgrade hooks failed timed out waiting for the condition on hook job
+__label__k8s_crashloop_backoff container process died with exit status 1 unhandled exception during app initialization CrashLoopBackOff
+__label__aks_lb_ingress_snat_network EnsuringLoadBalancerFailed user assigned cluster identity does not have Microsoft.Network/virtualNetworks/subnets/join/action
+__label__k8s_config_secret_missing Warning Failed Error secret db-credentials not found CreateContainerConfigError
+__label__helm_hook_atomic_timeout job.batch my-app-db-migrate already exists failed pre-upgrade hook blocking helm deploy
+__label__k8s_dns_service_network lookup api.stripe.com on 10.96.0.10:53 server misbehaving CoreDNS upstream forwarder failure
+__label__helm_repo_chart_not_found missing subchart tgz in charts/ folder causing helm install dependency error
+__label__helm_repo_chart_not_found Error failed to perform FetchReference on source oci://registry.corp.io/helm/gateway 401 Unauthorized
+__label__helm_repo_chart_not_found Chart.yaml dependency repository URL unreachable during helm dependency update
+__label__k8s_oom_killed pod elasticsearch-0 container elasticsearch terminated Reason OOMKilled exit code 137
+__label__k8s_image_pull_error InvalidImageName couldn't parse image name uppercase characters or double colon in image field
+__label__k8s_rbac_forbidden User system:serviceaccount:velero:velero cannot list volumesnapshots.snapshot.storage.k8s.io Forbidden
+__label__aks_csi_disk_file_storage kubectl logs csi-azuredisk-controller shows DiskServiceError attaching managed disk to VMSS
+__label__helm_repo_chart_not_found helm repo update failed HTTP 502 Bad Gateway from internal ChartMuseum
+__label__k8s_pvc_volume_mount pod rabbitmq-1 stuck in ContainerCreating Multi-Attach error for ReadWriteOnce volume
+__label__helm_template_values_error Error INSTALLATION FAILED error converting YAML to JSON yaml line 54 mapping values are not allowed in this context
+__label__k8s_config_secret_missing Warning Failed Error secret oauth-client-secret not found in namespace staging CreateContainerConfigError
+__label__helm_resource_already_exists helm upgrade --install fails because Secret app-secrets was created outside Helm without managed-by label
+__label__k8s_probe_failed pod stays 0/1 Running forever readiness probe path /readyz returns 503 database down
+__label__aks_upgrade_pdb_drain_failed AKS control plane upgraded but nodepool1 stuck in Failed state due to PodDrainFailure during rolling upgrade
+__label__k8s_crashloop_backoff Warning BackOff Back-off restarting failed container api-server in pod api-server-7d9f8b6c4-xk2lm
+__label__k8s_probe_failed Container web failed liveness probe will be restarted Warning Unhealthy
+__label__helm_operation_in_progress GitHub Actions deploy job timed out leaving helm release in pending-upgrade another operation is in progress
+__label__helm_webhook_api_deprecated no matches for kind "ServiceMonitor" in version "monitoring.coreos.com/v1" CRD not installed
+__label__k8s_config_secret_missing Error couldn't find key SMTP_PASSWORD in Secret notifications/mail-secret
+__label__aks_workload_identity_keyvault AADSTS70021: No matching federated identity record found for presented assertion subject system:serviceaccount:prod:api-sa
+__label__k8s_crashloop_backoff container crashed on boot invalid CLI argument unknown flag exit code 2 CrashLoopBackOff
+__label__k8s_pvc_volume_mount how to debug PVC stuck in Pending or pod FailedMount in kubernetes
+__label__aks_cni_subnet_ip_exhaustion azure-cni-networkmonitor / CNS error no available IPs in ipConfigurations on AKS worker node
+__label__helm_template_values_error why is helm failing with nil pointer evaluating interface when overriding values
+__label__aks_cni_subnet_ip_exhaustion AKS cluster VNet subnet out of IP addresses blocking node provisioning SubnetIsFull
+__label__k8s_dns_service_network Headless service clusterIP None returning NXDOMAIN before statefulset pods become Ready
+__label__k8s_dns_service_network CoreDNS loop detected in ConfigMap Corefile forwarding to 127.0.0.1 CrashLoop
+__label__aks_nodepool_scale_quota SkuNotAvailable for Standard_E16s_v5 in centralus when creating new AKS memory-optimized nodepool
+__label__k8s_config_secret_missing CreateContainerConfigError secret BasicAuth credentials missing key password
+__label__helm_template_values_error Error template mychart/templates/deployment.yaml:42:18 executing mychart/templates/deployment.yaml at <.Values.image.tag> nil pointer evaluating interface {}.tag
+__label__k8s_probe_failed Liveness probe failed HTTP probe failed with statuscode 502 kubelet killing container
+__label__helm_hook_atomic_timeout inspect helm get hooks and job logs when pre-upgrade or post-install hook fails
+__label__helm_webhook_api_deprecated admission webhook vpod.kb.io denied the request or returned 503 ServiceUnavailable during helm install
+__label__k8s_dns_service_network lookup kafka-headless.events.svc.cluster.local on 10.96.0.10:53 no such host
+__label__helm_template_values_error helm template failed executing templates/_helpers.tpl nil pointer evaluating interface {}.hosts
+__label__k8s_pending_scheduling Warning FailedScheduling 0/3 nodes are available 1 node(s) were unschedulable 2 Insufficient memory
+__label__aks_upgrade_pdb_drain_failed AKS nodepool provisioningState Failed after upgrade drain timeout on stateful workload
+__label__k8s_config_secret_missing CreateContainerConfigError envFrom configMapRef references missing configmap shared-env
+__label__aks_auth_kubelogin_kubeconfig private AKS API server unreachable from GitHub runner use az aks command invoke
+__label__k8s_oom_killed container exit code 137 out-of-memory kill in namespace analytics
+__label__aks_csi_disk_file_storage Azure Disk provisioned in eastus-1 cannot attach to AKS pod scheduled on node in eastus-2 volume node affinity conflict
+__label__helm_template_values_error helm upgrade error failed to render chart templates invalid Go template syntax
+__label__helm_repo_chart_not_found repository name stable not found in helm repo list
+__label__helm_resource_already_exists Error INSTALLATION FAILED Ingress public-api exists and cannot be imported into the current release
+__label__helm_template_values_error nil pointer evaluating interface {}.enabled when subchart values block omitted
+__label__k8s_pvc_volume_mount pod stuck in Terminating and new pod stuck in ContainerCreating due to stale VolumeAttachment
+__label__k8s_pending_scheduling Warning FailedScheduling predicate failed no nodes match nodeSelector kubernetes.io/arch=arm64
+__label__aks_acr_pull_unauthorized AKS cluster recreated with new kubelet managed identity breaking existing ACR AcrPull role
+__label__aks_workload_identity_keyvault webhook did not inject AZURE_FEDERATED_TOKEN_FILE into pod on AKS cluster
+__label__k8s_oom_killed nodejs process hit memory limit 768Mi killed by cgroup OOM killer exit 137
+__label__helm_template_values_error template rendering error wrong type for value expected string got map[string]interface {}
+__label__aks_upgrade_pdb_drain_failed UpgradeFailed node drain exceeded timeout pod terminationGracePeriodSeconds or PDB blocking eviction on AKS
+__label__aks_cni_subnet_ip_exhaustion troubleshoot FailedCreatePodSandBox azure-vnet IP allocation failure on AKS
+__label__aks_nodepool_scale_quota cluster autoscaler backoff on aks-userpool1 due to ZonalAllocationFailed
+__label__k8s_pvc_volume_mount PersistentVolumeClaim data-postgres-0 is Pending no persistent volumes available for this claim and no storage class is set
+__label__helm_webhook_api_deprecated failed calling webhook validate.kyverno.svc Post i/o timeout blocking helm chart deploy
+__label__k8s_crashloop_backoff State Waiting Reason CrashLoopBackOff container failed startup migration and exited
+__label__k8s_rbac_forbidden Error from server (Forbidden) pods/exec is forbidden User developer cannot create resource pods/exec
+__label__helm_webhook_api_deprecated Error UPGRADE FAILED Internal error occurred: failed calling webhook validate.nginx.ingress.kubernetes.io: connection refused
+__label__aks_lb_ingress_snat_network Azure Policy disallowed creation of Public IP causing AKS LoadBalancer service to stay <pending>
+__label__k8s_rbac_forbidden Error from server (Forbidden) pods is forbidden User system:serviceaccount:prod:app-sa cannot list resource pods in API group
+__label__aks_workload_identity_keyvault Key Vault CSI secret rotation not updating Kubernetes Secret or mount failing with 403
+__label__aks_node_notready_pleg custom UDR or firewall broke AKS node-to-apiserver tunnel causing all nodes NotReady
+__label__aks_workload_identity_keyvault federated identity credential subject mismatch expected system:serviceaccount:payments:worker-sa got default
+__label__k8s_crashloop_backoff pod search-indexer-1 0/1 CrashLoopBackOff 8 restarts in 15m
+__label__helm_resource_already_exists Error INSTALLATION FAILED HorizontalPodAutoscaler api-hpa exists and cannot be imported
+__label__aks_upgrade_pdb_drain_failed AKS nodepool stuck partially upgraded one node cordoned after PodDrainFailure
+__label__k8s_crashloop_backoff kubectl get pods shows STATUS CrashLoopBackOff RESTARTS 14 on backend deployment
+__label__aks_node_notready_pleg PLEG relist timeout containerd unresponsive on AKS Linux nodepool
+__label__aks_nodepool_scale_quota az aks nodepool add failed SkuNotAvailable requested size Standard_NC6s_v3 has restrictions in current subscription/region
+__label__helm_repo_chart_not_found troubleshoot helm pull chart not found and OCI registry login issues
+__label__helm_webhook_api_deprecated failed calling webhook admission.linkerd.io no endpoints available for service linkerd-destination
+__label__k8s_image_pull_error kubectl describe pod shows Back-off pulling image and Error ErrImagePull
+__label__aks_workload_identity_keyvault AADSTS70021 federated identity credential issuer URL changed after recreating AKS cluster
+__label__helm_template_values_error helm upgrade failed YAML parse error on templates/statefulset.yaml line 68
+__label__helm_repo_chart_not_found check helm repo list helm repo update and search available chart versions
+__label__aks_workload_identity_keyvault Key Vault CSI mount error failed to login with workload identity token exchange failed AADSTS70021
+__label__helm_repo_chart_not_found helm install oci://myregistry.azurecr.io/helm/orders --version 0.4.1 unauthorized
+__label__aks_csi_disk_file_storage inspect az disk list in MC_ resource group and CSI controller logs for AKS storage failure
+__label__k8s_pending_scheduling 0/8 nodes are available 8 node(s) didn't match topologySpreadConstraints maxSkew 1
+__label__k8s_crashloop_backoff Warning BackOff kubelet back-off 2m40s restarting failed container order-processor
+__label__aks_node_notready_pleg NodeNotReady on AKS cluster check node conditions and VMSS instance status
+__label__k8s_image_pull_error Back-off pulling image registry.example.io/platform/proxy:3.1.4 ImagePullBackOff
+__label__aks_acr_pull_unauthorized AKS pods fail with ErrImagePull unauthorized when pulling from Azure Container Registry in another tenant/sub
+__label__k8s_probe_failed my pod is Running 0/1 Ready and service has no endpoints because readiness probe keeps failing
+__label__helm_repo_chart_not_found helm pull oci://ghcr.io/org/charts/service --version 2.1.0 failed manifest unknown
+__label__aks_workload_identity_keyvault why is my AKS pod getting AADSTS70021 when authenticating with Azure Workload Identity
+__label__k8s_crashloop_backoff service pod restarts continuously with CrashLoopBackOff exit code 3 on startup
+__label__aks_nodepool_scale_quota AKS node pool powerState or provisioningState Failed after scaling beyond subscription vCPU limit
+__label__k8s_rbac_forbidden why am I getting Error from server (Forbidden) when running kubectl commands in a namespace
+__label__k8s_crashloop_backoff container failed to start java.lang.RuntimeException uncaught exception pod in CrashLoopBackOff
+__label__helm_resource_already_exists annotation validation error missing key meta.helm.sh/release-name must be set to my-release
+__label__aks_lb_ingress_snat_network AKS LoadBalancer health probe failing because externalTrafficPolicy Local and NSG blocks 168.63.129.16
+__label__helm_hook_atomic_timeout hook pod logs needed after helm reports pre-upgrade hooks failed job failed
+__label__aks_csi_disk_file_storage AttachVolume.Attach failed Azure Disk currently attached to VM aks-nodepool1-vmss000001
+__label__k8s_config_secret_missing how to fix CreateContainerConfigError when pod cannot find ConfigMap or Secret
+__label__k8s_config_secret_missing kubelet Error couldn't find key ENCRYPTION_KEY in Secret billing/crypto-secret
+__label__aks_node_notready_pleg diagnose AKS NotReady node using kubectl describe node and az vmss list-instances
+__label__k8s_pvc_volume_mount FailedAttachVolume volume pvc-445566 cannot be detached from unresponsive node
+__label__helm_resource_already_exists helm upgrade fails on newly added resource in chart that already existed manually in namespace
+__label__k8s_config_secret_missing State Waiting Reason CreateContainerConfigError Error configmap app-settings not found
+__label__aks_acr_pull_unauthorized Failed to pull image coreacr.azurecr.io/auth-proxy:v2.3 401 Unauthorized kubelet
+__label__k8s_pending_scheduling pod redis-replica-3 stuck Pending scheduler reports 0/3 nodes available
+__label__aks_upgrade_pdb_drain_failed az aks get-upgrades and kubectl get pdb -A to diagnose AKS upgrade failure
+__label__helm_hook_atomic_timeout post-upgrade smoke-test hook pod failed causing helm upgrade failure
+__label__aks_workload_identity_keyvault pod stuck in ContainerCreating failed to mount secrets-store-csi-driver volume from Azure Key Vault
+__label__helm_template_values_error schema validation error at /service/port must be greater than or equal to 1 values.schema.json
+__label__aks_acr_pull_unauthorized troubleshoot AKS cannot pull image from ACR azurecr.io unauthorized
+__label__k8s_probe_failed Warning Unhealthy Readiness probe failed dial tcp 10.244.5.14:8081 connect connection refused
+__label__helm_webhook_api_deprecated troubleshoot helm admission webhook errors and removed Kubernetes API kinds
+__label__aks_workload_identity_keyvault check AKS OIDC issuer URL and federated identity credentials with az aks show and az identity
+__label__k8s_pvc_volume_mount check PVC binding events and volumeattachments for pod stuck in ContainerCreating
+__label__k8s_rbac_forbidden pods/log is forbidden User qa-engineer cannot get resource pods/log in namespace production
+__label__aks_acr_pull_unauthorized run az aks check-acr to diagnose azurecr.io image pull failure on AKS
+__label__k8s_pvc_volume_mount Warning ProvisioningFailed PersistentVolumeClaim requested accessMode ReadWriteMany not supported by block storageclass
+__label__helm_operation_in_progress helm upgrade failed release payments-api is stuck in pending-upgrade state
+__label__k8s_pvc_volume_mount MountVolume.SetUp failed permission denied mounting volume into non-root container fsGroup issue
+__label__aks_lb_ingress_snat_network EnsuringLoadBalancerFailed requested internal LB static IP 10.50.1.10 is outside subnet CIDR or already in use
+__label__k8s_dns_service_network Service targetPort 8080 does not match container listening port 3000 causing connection refused
+__label__k8s_oom_killed how to debug kubernetes pod OOMKilled exit code 137 and check container memory usage
+__label__aks_nodepool_scale_quota cluster-autoscaler event ScaleUpFailed failed to create VMs in VMSS MC_ resource group
+__label__aks_acr_pull_unauthorized ACR network rule set defaultAction Deny blocking AKS egress IP from pulling container images
+__label__helm_repo_chart_not_found Error failed to authorize failed to fetch anonymous token oci://myacr.azurecr.io/helm/api:1.2.0 401 Unauthorized
+__label__aks_lb_ingress_snat_network Failed to ensure load balancer Retriable: false AuthorizationFailed on custom VNet resource group AKS
+__label__aks_node_notready_pleg kubectl get nodes shows aks-nodepool1-445566-vmss000001 NotReady for 15 minutes
+__label__aks_upgrade_pdb_drain_failed node cordoned SchedulingDisabled during failed AKS upgrade because PDB blocked pod eviction
+__label__helm_resource_already_exists Error INSTALLATION FAILED NetworkPolicy default-deny exists and cannot be imported into current release
+__label__k8s_image_pull_error Back-off pulling image artifactory.corp.local/docker/ml-job:gpu-v4 ImagePullBackOff
+__label__helm_webhook_api_deprecated fix helm upgrade failure after Kubernetes version upgrade due to removed beta APIs
+__label__aks_workload_identity_keyvault pod failing to start on AKS MountVolume.SetUp failed for volume kv-secrets SecretProviderClass
+__label__aks_workload_identity_keyvault check OIDC issuer profile workloadIdentity enabled and CSI logs on AKS
+__label__helm_template_values_error nil pointer evaluating interface {}.resources.limits.memory when .Values.resources is empty
+__label__helm_resource_already_exists annotation validation error key meta.helm.sh/release-namespace must equal staging current value is default
+__label__k8s_dns_service_network CoreDNS OOM or CPU throttling causing sporadic DNS lookup timeouts across cluster pods
+__label__k8s_oom_killed my container keeps getting killed with exit code 137 OOMKilled under heavy traffic
+__label__k8s_probe_failed Liveness probe failed Get http://10.244.2.77:8080/livez net/http request canceled Client.Timeout
+__label__k8s_pending_scheduling Warning FailedScheduling 0/8 nodes are available 8 Insufficient cpu preemption 0/8 nodes are available
+__label__helm_webhook_api_deprecated resource mapping not found for name: "api" namespace: "prod" from "": no matches for kind "HorizontalPodAutoscaler" in version "autoscaling/v2beta2"
+__label__k8s_config_secret_missing Warning Failed kubelet Error secret jwt-signing-key not found unable to create container config
+__label__helm_repo_chart_not_found helm pull failed 401 Unauthorized pulling private chart from Harbor or ACR OCI registry
+__label__k8s_image_pull_error how to check why kubernetes pod has ImagePullBackOff or ErrImagePull
+__label__k8s_oom_killed Warning SystemOOM container memory usage exceeded cgroup limit OOMKilled
+__label__helm_repo_chart_not_found local helm cache out of date cannot find newly released chart version
+__label__k8s_pvc_volume_mount volumeattachment object stuck with attached false blocking pod from mounting RWO volume
+__label__k8s_rbac_forbidden serviceaccount lacks verb watch and list on configmaps causing 403 Forbidden
+__label__aks_csi_disk_file_storage AttachVolume.Attach failed rpc error code Internal csi.azuredisk.storage.azure.com OperationPreempted
+__label__aks_node_notready_pleg Kubelet stopped posting node status on aks-userpool-98765432-vmss000004 status Ready Unknown
+__label__helm_template_values_error Error YAML parse error on mychart/templates/service.yaml error converting YAML to JSON yaml line 27 did not find expected key
+__label__k8s_rbac_forbidden leader election failed leases.coordination.k8s.io config-lock is forbidden for pod serviceaccount
+__label__helm_template_values_error error calling include template mychart.fullname not defined in _helpers.tpl
+__label__aks_lb_ingress_snat_network Warning SyncLoadBalancerFailed failed to update Azure Load Balancer backend pool for AKS service
+__label__aks_lb_ingress_snat_network Warning EnsuringLoadBalancerFailed internal load balancer subnet internal-lb-snet not found or invalid service.beta.kubernetes.io/azure-load-balancer-internal-subnet
+__label__k8s_rbac_forbidden client-go reflector failed to list *v1.Pod pods is forbidden 403 RBAC permission denied
+__label__k8s_image_pull_error my pod is stuck in ImagePullBackOff because the docker image tag does not exist
+__label__helm_operation_in_progress helm error another operation is in progress check helm history and release secrets
+__label__k8s_rbac_forbidden RBAC access denied User cannot patch statefulsets.apps in namespace database Forbidden
+__label__k8s_image_pull_error Warning Failed Error ErrImagePull net/http TLS handshake timeout pulling container image
+__label__aks_csi_disk_file_storage failed to provision volume with StorageClass managed-csi-premium rpc error AuthorizationFailed on disk resource group
+__label__helm_operation_in_progress helm rollback needed to clear pending-upgrade lock when another operation is in progress
+__label__aks_acr_pull_unauthorized kubelet identity clientId does not have AcrPull role on target ACR resource group
+__label__aks_upgrade_pdb_drain_failed single pod deployment protected by minAvailable 100% PDB caused az aks upgrade failure
+__label__k8s_dns_service_network connection reset by peer calling ClusterIP service port mismatch between port and targetPort
+__label__aks_cni_subnet_ip_exhaustion VNet subnet has 0 available IP addresses left causing AKS node creation and pod scheduling to fail SubnetIsFull
+__label__k8s_image_pull_error pod frontend-6d7e8f9a-k3l4m stuck in ImagePullBackOff imagePullSecret regcred invalid credentials
+__label__aks_acr_pull_unauthorized ErrImagePull 401 authentication required pulling oci image from sharedacr.azurecr.io on AKS
+__label__k8s_pvc_volume_mount PVC remains unbound no available PV matches requested capacity 500Gi and accessModes
+__label__k8s_rbac_forbidden Forbidden User system:anonymous cannot get path /api/v1/namespaces/default/pods
+__label__k8s_crashloop_backoff how to check previous container logs when pod is in CrashLoopBackOff
+__label__helm_repo_chart_not_found Error chart prometheus-community/kube-prometheus-stack version not found
+__label__helm_resource_already_exists Error UPGRADE FAILED rendered manifests contain a resource that already exists ConfigMap nginx-config
+__label__helm_hook_atomic_timeout helm upgrade --wait --atomic failed after 10m0s StatefulSet pod-1 never became Ready
+__label__k8s_crashloop_backoff go panic nil pointer dereference during init container main app CrashLoopBackOff
+__label__aks_lb_ingress_snat_network high FailedSnatConnections metric on AKS outbound kubernetes LoadBalancer causing sporadic ETIMEDOUT on egress
+__label__k8s_oom_killed cgroup memory limit exceeded process killed OOMKilled in pod etl-worker-2
+__label__k8s_config_secret_missing CreateContainerConfigError secretKeyRef references non-existent key API_TOKEN in secret external-api
+__label__helm_hook_atomic_timeout Error UPGRADE FAILED pre-upgrade hooks failed 1 error occurred: job db-migrate-hook failed: BackoffLimitExceeded
+__label__aks_acr_pull_unauthorized kubelet managed identity on AKS lacks AcrPull role assignment on Azure Container Registry
+__label__k8s_crashloop_backoff nodejs container exits with code 1 unhandled promise rejection pod restarting in CrashLoopBackOff
+__label__helm_webhook_api_deprecated mutating webhook TLS handshake error blocking helm install
+__label__k8s_pvc_volume_mount Warning FailedMount MountVolume.SetUp failed for volume tls-certs secret volume mount race timeout
+__label__k8s_crashloop_backoff pod worker-55f9b8c7d-m4k2p crashing repeatedly right after container starts
+__label__helm_template_values_error Error template gateway/templates/configmap.yaml:31 error calling tpl nil value passed to tpl
+__label__helm_repo_chart_not_found Error repo bitnami not found run helm repo add before installing chart
+__label__aks_workload_identity_keyvault legacy aad-pod-identity NMI 404/403 token error migrating to AKS Workload Identity
+__label__k8s_dns_service_network kubectl get svc,ep shows service exists but endpoints list is empty
+__label__helm_template_values_error helm lint fails with parse error unexpected "}}" in templates/deployment.yaml
+__label__helm_repo_chart_not_found unable to locate chart tarball in repository index.yaml 404 Not Found
+__label__helm_operation_in_progress release redis-cluster status pending-install blocking helm upgrade --install
+__label__k8s_probe_failed Liveness probe failed exec probe /app/healthcheck.sh exited with code 1
+__label__aks_workload_identity_keyvault WorkloadIdentityCredential authentication failed AADSTS700211 audience api://AzureADTokenExchange mismatch
+__label__helm_resource_already_exists ClusterRoleBindingexternal-dns-viewer exists in cluster and conflicts with new helm release install
+__label__k8s_pvc_volume_mount kubectl describe pvc shows Waiting for first consumer to be created before binding
+__label__helm_resource_already_exists two helm charts trying to create the same ConfigMap shared-env invalid ownership metadata
+__label__aks_node_notready_pleg debug unhealthy kubelet and PLEG timeout on Azure AKS node
+__label__aks_lb_ingress_snat_network Error syncing load balancer failed to ensure load balancer AuthorizationFailed cluster identity lacks Network Contributor on VNet subnet
+__label__aks_csi_disk_file_storage csi.azuredisk.storage.azure.com failed to attach disk Diskalreadylocked / DanglingAttachError to another AKS VMSS node
+__label__k8s_pending_scheduling deployment scaled to 10 replicas but 4 pods stay Pending Insufficient cpu
+__label__k8s_crashloop_backoff Back-off restarting failed container fluent-bit in pod fluent-bit-ds-9x7z2 namespace logging
+__label__k8s_rbac_forbidden pod log shows 403 Forbidden when reading secret via Kubernetes REST API
+__label__aks_cni_subnet_ip_exhaustion AKS dynamic IP allocation pod subnet exhausted no free IPs remaining for new pods
+__label__k8s_config_secret_missing kubectl describe pod shows Warning Failed Error configmap global-config not found
+__label__helm_hook_atomic_timeout Error UPGRADE FAILED timed out waiting for the condition during helm --wait deployment
+__label__aks_workload_identity_keyvault ServiceAccount annotated with wrong client-id instead of User Assigned Managed Identity clientId on AKS
+__label__k8s_image_pull_error Failed to pull image registry.gitlab.com/core/api:sha-99182 unauthorized authentication required
+__label__k8s_pending_scheduling pod ml-trainer-7b8c9d-z2x1 stuck in Pending 0/4 nodes are available 4 Insufficient nvidia.com/gpu
+__label__aks_auth_kubelogin_kubeconfig az aks get-credentials --admin returns Getting static credential is not allowed because this cluster is set to disable local accounts
+__label__aks_acr_pull_unauthorized why can't my AKS cluster pull images from our Azure Container Registry azurecr.io
+__label__helm_resource_already_exists missing key app.kubernetes.io/managed-by must be set to Helm when adopting existing Kubernetes resource
+__label__aks_cni_subnet_ip_exhaustion inspect AKS networkProfile and VNet subnet ipConfigurations count via Azure CLI
+__label__aks_auth_kubelogin_kubeconfig Azure RBAC for Kubernetes user lacks Azure Kubernetes Service RBAC Cluster User role on AKS resource
+__label__helm_webhook_api_deprecated MutatingWebhookConfiguration timeout 10s exceeded when helm applies Deployment manifest
+__label__k8s_crashloop_backoff my pod is stuck in CrashLoopBackOff and keeps restarting every few minutes
+__label__aks_upgrade_pdb_drain_failed how to fix az aks upgrade failure blocked by PodDisruptionBudget or failed provisioningState
+__label__aks_cni_subnet_ip_exhaustion pod network setup failed on AKS node azure-vnet IPAM failed to assign IPv4 address
+__label__aks_node_notready_pleg aks-default-223344-vmss000001 status NotReady SchedulingDisabled
+__label__k8s_dns_service_network requests to internal microservice fail with dial tcp i/o timeout after applying NetworkPolicy
+__label__k8s_oom_killed node kernel invoked oom-killer on container redis-cache rss 4194304kB OOMKilled
+__label__helm_repo_chart_not_found Error chart ingress-nginx not found in https://kubernetes.github.io/ingress-nginx repository index stale
+__label__aks_auth_kubelogin_kubeconfig To sign in, use a web browser to open the page https://microsoft.com/devicelogin kubelogin hanging in CI pipeline on AKS
+__label__k8s_config_secret_missing why does kubectl get pods say CreateContainerConfigError for my deployment
+__label__k8s_pending_scheduling Warning FailedScheduling 0/6 nodes are available 6 node(s) didn't match Pod's node affinity/selector
+__label__aks_cni_subnet_ip_exhaustion Subnet /26 full on AKS cluster using Azure CNI traditional IP allocation
+__label__helm_operation_in_progress ArgoCD or Flux helm controller error another operation (install/upgrade/rollback) is in progress
+__label__aks_workload_identity_keyvault inspect secrets-store-csi-driver and provider-azure logs in kube-system on AKS
+__label__k8s_probe_failed Warning Unhealthy Readiness probe errored rpc error code Unknown exec /bin/grpc_health_probe failed
+__label__aks_cni_subnet_ip_exhaustion Warning FailedCreatePodSandBox plugin type="azure-vnet" failed (add): Failed to allocate address: No available addresses
+__label__helm_resource_already_exists helm install crd conflict rendered manifests contain a resource that already exists
+__label__aks_workload_identity_keyvault diagnose federated identity and Key Vault RBAC issues on AKS using az cli and kubectl
+__label__helm_template_values_error helm template --debug fails with bad character U+002D in define block
+__label__helm_webhook_api_deprecated helm dry-run=server fails with no matches for kind in version removed K8s API
+__label__helm_repo_chart_not_found subchart dependency version constraint ^2.4.0 has no matching version in helm repo
+__label__aks_node_notready_pleg aks-systempool-34567890-vmss000000 NotReady container runtime containerd is down or unresponsive
+__label__helm_template_values_error error converting YAML to JSON multiline string in ConfigMap not indented with nindent
+__label__helm_operation_in_progress how to fix helm Error UPGRADE FAILED another operation install upgrade rollback is in progress
+__label__k8s_pending_scheduling kubectl describe pod shows Warning FailedScheduling Insufficient memory and cpu
+__label__helm_resource_already_exists Error INSTALLATION FAILED rendered manifests contain a resource that already exists Secret db-url
+__label__aks_acr_pull_unauthorized 401 Unauthorized pulling image from dataacr.azurecr.io on AKS worker node
+__label__helm_resource_already_exists adopt existing Kubernetes deployment into Helm release metadata labels and annotations
+__label__aks_cni_subnet_ip_exhaustion scaling AKS nodepool from 6 to 8 nodes fails with SubnetIsFull on /24 VNet subnet
+__label__k8s_probe_failed how to troubleshoot failing readiness and liveness probes in kubernetes
+__label__aks_workload_identity_keyvault azure-wi-webhook-controller-manager did not mutate pod because azure.workload.identity/use label was missing
+__label__aks_auth_kubelogin_kubeconfig Unable to connect to the server: lookup myaks-dns-1234.privatelink.westus2.azmk8s.io no such host
+__label__k8s_rbac_forbidden Error from server (Forbidden) persistentvolumeclaims is forbidden User system:serviceaccount:team-a:runner cannot delete
+__label__aks_cni_subnet_ip_exhaustion Code: SubnetIsFull Message: Subnet aks-subnet with address prefix 10.10.1.0/24 does not have enough capacity for 31 IP addresses
+__label__aks_auth_kubelogin_kubeconfig AADSTS65001 user or administrator has not consented to use application kubelogin AKS login
+__label__helm_repo_chart_not_found Error Chart.lock is out of sync with Chart.yaml run helm dependency build or update
+__label__aks_auth_kubelogin_kubeconfig how to connect to private AKS cluster or fix kubelogin Unauthorized error with Azure CLI
+__label__k8s_oom_killed kubectl describe pod shows Last State Terminated Reason OOMKilled memory limit 2Gi
+__label__helm_resource_already_exists Unable to continue with update Secret tls-cert exists and cannot be imported invalid ownership metadata
+__label__helm_webhook_api_deprecated after Kubernetes 1.28+ upgrade helm upgrade fails because stored release secret has deprecated API version
+__label__aks_lb_ingress_snat_network inspect LoadBalancer events and AKS egress endpoints when ingress or outbound network fails
+__label__helm_resource_already_exists invalid ownership metadata missing meta.helm.sh/release-name and meta.helm.sh/release-namespace
+__label__helm_webhook_api_deprecated stored Helm release manifest references removed API version blocking upgrades after cluster K8s upgrade
+__label__k8s_pending_scheduling how to debug kubernetes pod stuck in Pending due to FailedScheduling
+__label__aks_nodepool_scale_quota az aks nodepool show reports provisioningState Failed after unsuccessful scale-out
+__label__aks_auth_kubelogin_kubeconfig kubelogin get-token failed AADSTS700016 Application with identifier server-app-id was not found in directory
+__label__k8s_dns_service_network java.net.UnknownHostException catalog-service.default.svc.cluster.local Temporary failure in name resolution
+__label__aks_csi_disk_file_storage pod on AKS stuck in ContainerCreating csi.azuredisk.storage.azure.com failed to attach managed disk
+__label__aks_upgrade_pdb_drain_failed PodDrainFailure during AKS upgrade pod eviction rejected by disruption budget
+__label__aks_nodepool_scale_quota VM SKU capacity unavailable SkuNotAvailable blocking AKS node pool creation
+__label__helm_webhook_api_deprecated why does helm upgrade fail with Internal error occurred failed calling webhook
+__label__aks_upgrade_pdb_drain_failed recover failed AKS nodepool upgrade blocked by PDB or surge capacity
+__label__aks_upgrade_pdb_drain_failed az aks upgrade aborted after 30m node drain timeout Eviction API returned 429 TooManyRequests PDB violation
+__label__aks_acr_pull_unauthorized az aks check-acr reports FAILED Unauthorized access to ACR registry from AKS
+__label__k8s_pvc_volume_mount Multi-Attach error ReadWriteOnce PVC still attached to old node during deployment rolling update
+__label__k8s_dns_service_network Temporary failure in name resolution resolving internal svc.cluster.local hostname
+__label__k8s_config_secret_missing pod ingestion-api-3b4c5d-v6b7 0/1 CreateContainerConfigError secret rabbit-secret not found
+__label__aks_lb_ingress_snat_network EnsuringLoadBalancerFailed public IP resource is in another resource group and AKS identity lacks Network Contributor
+__label__helm_hook_atomic_timeout database migration helm pre-upgrade hook pod crashed SQL syntax error blocking release
+__label__k8s_pvc_volume_mount Warning ProvisioningFailed storageclass premium-nvme does not exist in cluster
+__label__k8s_dns_service_network getaddrinfo ENOTFOUND redis-master.cache.svc.cluster.local DNS resolution failing inside pod
+__label__k8s_dns_service_network dial tcp 10.96.88.12:443 i/o timeout calling ClusterIP backed by pods in different namespace
+__label__helm_repo_chart_not_found how to fix helm chart or version not found in repository or OCI registry
+__label__k8s_probe_failed service returns 503 unavailable because all backend pods fail readiness probe
+__label__k8s_probe_failed Warning Unhealthy Liveness probe failed Get http://10.244.1.45:8080/healthz context deadline exceeded
+__label__aks_cni_subnet_ip_exhaustion az monitor activity-log shows SubnetIsFull when adding node to AKS cluster using Azure CNI
+__label__aks_nodepool_scale_quota requested VM size Standard_D4s_v3 is restricted in zone 1 SkuNotAvailable during az aks nodepool add
+__label__helm_operation_in_progress helm history my-app shows revision 5 deployed and revision 6 pending-upgrade
+__label__k8s_pending_scheduling pod batch-etl-99123 Pending scheduler says didn't match Pod's node affinity
+__label__helm_hook_atomic_timeout Error UPGRADE FAILED pre-upgrade hooks failed job Liquibase migration failed
+__label__helm_template_values_error helm lint and template debug for YAML indentation and nil pointer errors
+__label__aks_auth_kubelogin_kubeconfig Unable to connect to the server: dial tcp 20.85.112.40:443: i/o timeout client IP not in AKS api-server-authorized-ip-ranges
+__label__k8s_image_pull_error rpc error code Unknown desc failed to pull image 404 Not Found repository not found ErrImagePull
+__label__aks_node_notready_pleg AKS node flipped to NotReady under heavy container churn and disk I/O
+__label__aks_nodepool_scale_quota Operation could not be completed as it results in exceeding approved Total Regional vCPUs quota on AKS
+__label__aks_auth_kubelogin_kubeconfig why am I getting Unauthorized or kubelogin token error when running kubectl on AKS
+__label__helm_resource_already_exists helm install failed because Deployment backend already exists from manual kubectl apply
+__label__k8s_image_pull_error Error ErrImagePull pull access denied repository does not exist or may require docker login
+__label__helm_hook_atomic_timeout debug failing helm lifecycle hooks pre-install pre-upgrade post-install
+__label__k8s_pending_scheduling scheduler cannot place pod onto any node requested 8000m cpu exceeds allocatable node capacity
+__label__helm_operation_in_progress Error UPGRADE FAILED another operation install upgrade rollback is in progress for release ingress-nginx
+__label__aks_auth_kubelogin_kubeconfig Unable to connect to the server: dial tcp 10.220.0.4:443: i/o timeout connecting to private AKS cluster privateFqdn
+__label__aks_csi_disk_file_storage StorageAccountIsNotProvisioned or firewall AuthorizationFailure in csi-azurefile-controller logs on AKS
+__label__aks_upgrade_pdb_drain_failed evicting pod prod/payment-worker-0 failed 429 Cannot evict pod violates disruption budget during AKS upgrade
+__label__helm_resource_already_exists ServiceAccount app-sa in namespace prod exists and cannot be imported into the current release invalid ownership metadata
+__label__k8s_pending_scheduling pod cannot be scheduled because of strict podAntiAffinity and insufficient nodes
+__label__k8s_crashloop_backoff Back-off restarting failed container ingest-worker pod status CrashLoopBackOff
+__label__k8s_config_secret_missing State Waiting Reason CreateContainerConfigError configmapKeyRef key APP_ENV not present
+__label__helm_hook_atomic_timeout pre-upgrade hook pod stuck in Pending or ImagePullBackOff until helm hook timeout expired
+__label__k8s_probe_failed pod health check endpoint /healthz returning 500 causing Readiness probe failure
+__label__aks_cni_subnet_ip_exhaustion NetConfigFailed or SubnetIsFull error in MC_ resource group VMSS network interface on AKS
+__label__aks_lb_ingress_snat_network custom UDR 0.0.0.0/0 routing to Azure Firewall asymmetric routing breaking AKS public LoadBalancer ingress
+__label__aks_csi_disk_file_storage ReadWriteMany requested on managed-csi Azure Disk StorageClass which only supports ReadWriteOnce without maxShares
+__label__k8s_probe_failed HTTP probe failed with statuscode 504 Gateway Timeout on readiness check
+__label__helm_hook_atomic_timeout helm deploy with --atomic rolled back after 5m0s readiness timeout on canary pods
+__label__k8s_crashloop_backoff pod metrics-exporter-9f8d7c-z3x1 restarting in CrashLoopBackOff loop every 5 minutes
+__label__aks_acr_pull_unauthorized Failed to pull image finopsacr.azurecr.io/etl:1.9.3 rpc error code Unknown 401 Unauthorized
+__label__aks_cni_subnet_ip_exhaustion check AKS networkProfile maxPods and subnet IP usage when SubnetIsFull occurs
+__label__helm_hook_atomic_timeout atomic helm upgrade reverted release because container crashed during readiness wait window
+__label__aks_auth_kubelogin_kubeconfig CI pipeline service principal cannot authenticate to AAD-enabled AKS cluster without kubelogin -l spn
+__label__k8s_image_pull_error rpc error code Unknown desc failed to pull and unpack image manifest for tag v1.0.99 not found

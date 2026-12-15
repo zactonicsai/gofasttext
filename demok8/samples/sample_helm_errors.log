@@ -1,0 +1,9 @@
+# Sample Helm release, chart, hook, and webhook error outputs
+# Run with: ./k8s-debug.sh --file samples/sample_helm_errors.log
+
+Error: UPGRADE FAILED: another operation (install/upgrade/rollback) is in progress on release api-gateway
+Error: INSTALLATION FAILED: ServiceAccount "worker-sa" exists and cannot be imported into the current release: invalid ownership metadata
+Error: YAML parse error on webapp/templates/configmap.yaml: error converting YAML to JSON: yaml: line 34: did not find expected key
+Error: failed to download "bitnami/redis" version "99.1.0" not found in repository; try helm repo update
+Error: Release "orders" failed, and has been rolled back due to atomic being set: timed out waiting for the condition
+Error: UPGRADE FAILED: Internal error occurred: failed calling webhook "validate.nginx.ingress.kubernetes.io": no endpoints available for service
